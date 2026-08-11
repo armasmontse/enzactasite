@@ -225,7 +225,9 @@ window.cookieconsent.initialise({
     <img href="#" src='<?php echo $GLOBALS['mosConfig_image_site']; ?>/images/US/Home/Enzacta_banner08.jpg' />
     <img href="#" src='<?php echo $GLOBALS['mosConfig_image_site']; ?>/images/US/Home/Enzacta_banner09.jpg' />-->
     
-    <img href="https://us.shopenzacta.com/products/alfa-cafe-nutra-signature-blend" src='<?php echo $GLOBALS['mosConfig_image_site']; ?>/images/<?php echo $img_path; ?>/Home/2604_Banner_CL_Signature.jpg' target='_blank' />
+    <!-- <img href="https://us.shopenzacta.com/products/summer-reunion-bundle" src='<?php echo $GLOBALS['mosConfig_image_site']; ?>/images/<?php echo $img_path; ?>/Home/Banner-SummerReunion-Classic-v1.jpg' target='_blank' /> -->
+    
+    <img href="https://us.shopenzacta.com/products/alfa-cafe-nutra-signature-blend" src='<?php echo $GLOBALS['mosConfig_image_site']; ?>/images/<?php echo $img_path; ?>/Home/banner-classic-without-Badge.jpg' target='_blank' />
     
     <img href="https://us.shopenzacta.com/products/alfa-pxp-pet-formula" src='<?php echo $GLOBALS['mosConfig_image_site']; ?>/images/<?php echo $img_path; ?>/Home/2603_Banner_CL_PET.jpg' target='_blank' />
 

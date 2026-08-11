@@ -1,8 +1,17 @@
 <style>
     #loopedSlider ul.paginations {
-        width: 170px;
-        background-color: #ffffffd1;
-        padding-left: 10px;
+        /* 4 Slides */
+		width: 140px;
+		/* 5 Slides */
+		/* width: 170px; */
+		/* 6 Slides */
+		/* width: 200px; */
+		/* 7 Slides */
+		/* width: 225px; */
+		/* 9 Slides */
+		/* width: 260px; */
+		background-color: #ffffffd1;
+		padding-left: 10px;
     }
     ul.paginations li.active a {
         color: #299973;
@@ -15,11 +24,11 @@
 
 <div class="slides" style="cursor: initial;">
 
-    <div>
+    <!-- <div>
         <a href="?option=com_phpshop&page=shop.browse&category_id=33184d9a3b5b9cc7e9344e8a16bdf033&category_parent_id=78afb96a047f67433453122393410306&option=com_phpshop&Itemid=3174" target="_self">
             <img src="https://media.enzactainternational.com/iboblast/slides/US/EN/Banner_SO_Summer_260623.jpg" width="700" height="110" alt="Summer Reunion Bundle">
         </a>
-    </div>
+    </div> -->
 
     <!-- <div>
         <a href="https://us.shopenzacta.com/products/alfa-cafe-nutra-signature-blend" target="_blank">
