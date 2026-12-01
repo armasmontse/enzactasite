@@ -176,7 +176,7 @@ hr
     <!--Formato Lista de Precios - PUBLICAR EL 01 DE ENERO 2025 - 10:05am-->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Lista de Precios</span></div>
     <div class="col_3 alleft p10">Consulta los precios de los productos.</div>
-    <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/ListaPrecios_260717.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
+    <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/ListaPrecios_261124.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
 
     <div class="clear"></div>
     <hr />
@@ -184,7 +184,7 @@ hr
      <!--Formato Lista de Precios Sugeridos - PUBLICAR EL 01 DE ENERO 2025 - 10:05am-->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Lista de Precios Sugeridos</span> </div>
     <div class="col_3 alleft p10">Consulta los precios sugeridos de los productos.</div>
-    <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/ListaPreciosSugeridos_260717.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
+    <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/ListaPreciosSugeridos_261126.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
 
     <div class="clear"></div>
     <hr />
