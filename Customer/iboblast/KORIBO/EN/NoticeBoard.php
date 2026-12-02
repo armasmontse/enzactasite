@@ -116,17 +116,31 @@ hr {
     <div class="col_1 alcenter bo-ibo-title Notice-3rd-COL">View:</div>
     <div class="col_1 alleft bo-ibo-title Notice-4rd-COL">Post date:</div>
 
+    <!--  Change of Return Address -->
+    <div class="col_3 mleft Notice-1st-COL">
+        <span class="green bold p12">&nbsp; &nbsp; &nbsp;176</span>
+    </div>
+    <div class="col_3 alleft p10 Notice-2nd-COL">Change of Return Address</div>
+    <div class="col_1 alcenter Notice-3rd-COL">
+        <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/KR/Notice/ReturnAddressChange_EN_261201.png">
+            <img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" />
+        </a>
+    </div>
+    <div class= "col_3 alleft p10 Notice-4rd-COL">12/1/2026</div>
+    <div class="clear"></div>
+    <hr />
+
     <!--  December Credit card free Installment payment -->
     <div class="col_3 mleft Notice-1st-COL">
         <span class="green bold p12">&nbsp; &nbsp; &nbsp;175</span>
     </div>
     <div class="col_3 alleft p10 Notice-2nd-COL">December Credit card free Installment payment</div>
     <div class="col_1 alcenter Notice-3rd-COL">
-        <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/KR/Notice/DecCreditInstallmentPayment_EN_261127.png">
+        <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/KR/Notice/DecCreditInstallmentPayment_EN_261201.png">
             <img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" />
         </a>
     </div>
-    <div class= "col_3 alleft p10 Notice-4rd-COL">11/27/2026</div>
+    <div class= "col_3 alleft p10 Notice-4rd-COL">12/1/2026</div>
     <div class="clear"></div>
     <hr />
 
