@@ -115,10 +115,10 @@ h1.alright.green {
   <div class="col_1 alcenter bo-ibo-title">Descargar:</div>
   <div class="clear"></div>
 
-  <!-- Calendario 2026 -->    
-<div class="col_3 mleft mbottom30"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg">&nbsp;&nbsp;&nbsp;Calendario ENZACTA 2026</span></div>
-  <div class="col_3 alleft p10"> Encuentra la programación de los diferentes pagos de 2026. </div>
-  <div class="col_1 alcenter"> <a href="https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/CO/Documents/C-004-COSP1-251120-s.pdf" target="_blank"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/downloadarrow-icon.svg"></a> </div>
+  <!-- Calendario 2027 -->    
+<div class="col_3 mleft mbottom30"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg">&nbsp;&nbsp;&nbsp;Calendario ENZACTA 2027</span></div>
+  <div class="col_3 alleft p10"> Encuentra la programación de los diferentes pagos de 2027. </div>
+  <div class="col_1 alcenter"> <a href="https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/CO/Documents/C-004-COSP1-261111.pdf" target="_blank"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/downloadarrow-icon.svg"></a> </div>
   <div class="clear"></div>
   <hr />  
 
