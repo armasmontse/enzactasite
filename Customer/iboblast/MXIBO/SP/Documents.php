@@ -143,7 +143,7 @@ hr
     <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Calendario ENZACTA 2027</span></div>
     <div class="col_3 alleft p10"> Encuentra la programación de los diferentes pagos de 2027. </div>
     <div class="col_1 alcenter"> 
-        <a target='_blank' href="https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/MX/Documents/C-004-MXSP1-261111.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a>
+        <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-004-MXSP1-261111.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a>
     </div>
     <div class="clear"></div>
     <hr /> 
