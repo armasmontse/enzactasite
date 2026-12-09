@@ -139,23 +139,23 @@ hr
     <div class="col_1 alcenter bo-ibo-title">Descargar:</div>
     <div class="clear"></div>
 
-     <!--Calendario 2026-->
-    <div class="col_3 mleft mbottom20"><span class="green bold p12"> Calendario ENZACTA 2026</span></div>
-    <div class="col_3 alleft p10"> Encuentra la programación de los diferentes pagos de 2026. </div>
+     <!-- Calendario 2027-->
+    <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Calendario ENZACTA 2027</span></div>
+    <div class="col_3 alleft p10"> Encuentra la programación de los diferentes pagos de 2027. </div>
     <div class="col_1 alcenter"> 
-        <a target='_blank' href="https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/MX/Documents/C-004-MXSP1-251120-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a> 
+        <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-004-MXSP1-261111.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a>
     </div>
     <div class="clear"></div>
     <hr /> 
 
-  <!--FastPlan - PUBLICAR EL 01 DE ENERO 2025 - 10:05am-->
+  <!-- FastPlan -->
   <div class="col_3 mleft mbottom30"><span class="green bold p12"> FastPlan</span></div>
     <div class="col_3 alleft p10"> Ten a la mano la información vital de tu negocio. </div>
     <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/FastPlanMXSP1-260127-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a></div>
     <div class="clear"></div>
     <hr />
 
-        <!--Formato Autoship y Cashautoship - PUBLICAR EL 01 DE ENERO 2025 - 10:05am -->
+        <!-- Formato Autoship y Cashautoship -->
         <div class="col_3 mleft mbottom20"><span class="green bold p12"> Formato de Autoship y Cash Autoship</span></div>
     <div class="col_3 alleft p10">Este formato te permitirá programar tus compras.</div>
     <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-002-MX1-251222-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
@@ -164,7 +164,7 @@ hr
     <div class="clear"></div>
     <hr/> 
 
-    <!--Formato de Registro - PUBLICAR EL 01 DE ENERO 2025 - 10:05am-->
+    <!-- Formato de Registro -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"> Formato de Registro</span></div>
     <div class="col_3 alleft p10">Este formato te permitirá incluir nueva gente dentro de tu red de negocio.</div>
     <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-006-MX1-251217-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a></div>
@@ -173,7 +173,7 @@ hr
     <div class="clear"></div>
     <hr />   
 
-    <!--Formato Lista de Precios - PUBLICAR EL 01 DE ENERO 2025 - 10:05am-->
+    <!-- Formato Lista de Precios -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Lista de Precios</span></div>
     <div class="col_3 alleft p10">Consulta los precios de los productos.</div>
     <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/ListaPrecios_261124.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
@@ -181,7 +181,7 @@ hr
     <div class="clear"></div>
     <hr />
 
-     <!--Formato Lista de Precios Sugeridos - PUBLICAR EL 01 DE ENERO 2025 - 10:05am-->
+    <!-- Formato Lista de Precios Sugeridos -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Lista de Precios Sugeridos</span> </div>
     <div class="col_3 alleft p10">Consulta los precios sugeridos de los productos.</div>
     <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/ListaPreciosSugeridos_261126.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
@@ -189,7 +189,7 @@ hr
     <div class="clear"></div>
     <hr />
 
-    <!--Formato Orden de Compra - PUBLICAR EL 01 DE ENERO 2026 - 10:05am-->
+    <!-- Formato Orden de Compra -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"> Orden de Compra </span></div>
     <div class="col_3 alleft p10"> Genera una compra de cualquier producto. </div>
     <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-001-MX1-251218-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a></div>
@@ -236,7 +236,7 @@ hr
     <div class="clear"></div>
     <hr />
     
-    <!-- folletos nuevos START - PUBLICAR EL 01 DE ENERO 2025 - 10:05am-->   
+    <!-- Folletos nuevos START -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Folleto de Autoship</span></div>
     <div class="col_3 alleft p10"> ¡Inscríbete en Autoship con tu tarjeta de crédito! </div>
     <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/FlyerAutoship-MX-260128-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a> </div>
@@ -244,7 +244,7 @@ hr
     <div class="clear"></div>
     <hr /> 
 
-    <!-- folletos nuevos START - PUBLICAR EL 01 DE ENERO 2025 - 10:05am-->
+    <!-- Folletos nuevos START -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Folleto de Opciones de Inscripción</span></div>
     <div class="col_3 alleft p10"> ¡Elige el paquete de tu preferencia y comienza tu negocio con éxito! </div>
     <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/Flyer-Inscripciones-251222-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a> </div>
