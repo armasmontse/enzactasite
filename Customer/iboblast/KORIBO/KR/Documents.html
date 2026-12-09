@@ -291,9 +291,9 @@
 							<a href="https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KRKO1-261125.pdf" target="_blank"><button class="KR-documents-button">문서 열기</button></a>
 						</div>
 						<div class="KR-doc-share-btn buttonShareApi">
-							<button class="vShare-R2">문서 공유</button>
+							<button class="vShare-R11">문서 공유</button>
 						</div>
-						<div class="KR-doc-share-btn icon-share-container share-icons-container-R2"></div>
+						<div class="KR-doc-share-btn icon-share-container share-icons-container-R11"></div>
 					</div>
 				</div>
 	
@@ -648,6 +648,7 @@
 		var shareButton8 = document.querySelector('.vShare-R8')
 		//var shareButton9 = document.querySelector('.vShare-R9')
 		var shareButton10 = document.querySelector('.vShare-R10')
+		var shareButton11 = document.querySelector('.vShare-R11')
 		var shareButton12 = document.querySelector('.vShare-R12')
 		var shareButton13 = document.querySelector('.vShare-R13')
 		var shareButton14 = document.querySelector('.vShare-R14')
@@ -681,6 +682,7 @@
 		var shareiconButton8 = document.querySelector('.share-icons-container-R8')
 		//var shareiconButton9 = document.querySelector('.share-icons-container-R9')
 		var shareiconButton10 = document.querySelector('.share-icons-container-R10')
+		var shareiconButton11 = document.querySelector('.share-icons-container-R11')
 		var shareiconButton12 = document.querySelector('.share-icons-container-R12')
 		var shareiconButton13 = document.querySelector('.share-icons-container-R13')
 		var shareiconButton14 = document.querySelector('.share-icons-container-R14')
@@ -766,6 +768,12 @@
 		  function share10() {
 			navigator.share({
 			  text: 'https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/KR/Documents/ENZACTA-World_Book_20250527.pdf',
+			})
+		  }
+		  shareButton11.addEventListener('click', share11)
+		  function share11() {
+			navigator.share({
+			  text: 'https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KRKO1-261125.pdf',
 			})
 		  }
 		  
@@ -1159,6 +1167,28 @@
 						'</div>' +
 						'</a>' +
 				  '</div>';  
+				  shareiconButton11.innerHTML =
+				  '<div class="sm-do-share-cointainer sm-do-share-cointainer-space3">' +
+					  '<p class="sm-do-share-cointainer-sharetitle"><b>공유 방법:</b></p>' +
+						'<a href="mailto:?subject=2027 수당 달력&body=https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KRKO1-261125.pdf">' +
+						'<div class="sm-do-share-icon-cont share-tooltip">' +
+						'<img src="iboblast/USIBO/EN/img/email_2.svg" alt="">' +
+						'<span class="share-tooltiptext">이메일로 공유</span>' +
+						'</div>' +
+						'</a>' +
+						'<a href="sms:&body=2027 수당 달력: https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KRKO1-261125.pdf">' +
+						'<div class="sm-do-share-icon-cont share-tooltip">' +
+						'<img src="iboblast/USIBO/EN/img/sms_2.svg" alt="">' +
+						'<span class="share-tooltiptext">SMS를 통해 공유</span>' +
+						'</div>' +
+						'</a>' +
+						'<a href="whatsapp://send?text=2027 수당 달력: https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KRKO1-261125.pdf">' +
+						'<div class="sm-do-share-icon-cont share-tooltip">' +
+						'<img src="iboblast/USIBO/EN/img/whatsapp_2.svg" alt="">' +
+						'<span class="share-tooltiptext">Whatsapp으로 공유</span>' +
+						'</div>' +
+						'</a>' +
+				  '</div>';
 				  shareiconButton12.innerHTML =
 				  '<div class="sm-do-share-cointainer sm-do-share-cointainer-space3">' +
 					  '<p class="sm-do-share-cointainer-sharetitle"><b>공유 방법:</b></p>' +
@@ -1801,6 +1831,22 @@
 						'</div>' +
 						'</a>' +
 						'<a href="whatsapp://send?text=Membership Benefits Guide: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/KR/Documents/ENZACTA-World_Book_20250527.pdf">' +
+						'<div class="sm-do-share-icon-cont share-tooltip">' +
+						'<img src="iboblast/USIBO/EN/img/whatsapp_2.svg" alt="">' +
+						'<span class="share-tooltiptext">Whatsapp으로 공유</span>' +
+						'</div>' +
+						'</a>' +
+				  '</div>';
+				  shareiconButton11.innerHTML =
+				  '<div class="sm-do-share-cointainer sm-do-share-cointainer-space2">' +
+					  '<p class="sm-do-share-cointainer-sharetitle2"><b>공유 방법:</b></p>' +
+						'<a href="mailto:?subject=2027 수당 달력&body=https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KRKO1-261125.pdf">' +
+						'<div class="sm-do-share-icon-cont share-tooltip">' +
+						'<img src="iboblast/USIBO/EN/img/email_2.svg" alt="">' +
+						'<span class="share-tooltiptext">이메일로 공유</span>' +
+						'</div>' +
+						'</a>' +
+						'<a href="whatsapp://send?text=2027 수당 달력: https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KRKO1-261125.pdf">' +
 						'<div class="sm-do-share-icon-cont share-tooltip">' +
 						'<img src="iboblast/USIBO/EN/img/whatsapp_2.svg" alt="">' +
 						'<span class="share-tooltiptext">Whatsapp으로 공유</span>' +

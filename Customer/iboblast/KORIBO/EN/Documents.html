@@ -286,9 +286,9 @@
 						<a href="https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KREN1-261125.pdf" target="_blank"><button class="KR-documents-button">Open document</button></a>
 					</div>
 					<div class="KR-doc-share-btn buttonShareApi">
-						<button class="vShare-R1">SHARE</button>
+						<button class="vShare-R11">SHARE</button>
 					</div>
-					<div class="KR-doc-share-btn icon-share-container share-icons-container-R1"></div>
+					<div class="KR-doc-share-btn icon-share-container share-icons-container-R11"></div>
 				</div>
 			</div>
 
@@ -650,6 +650,7 @@ if(kakaotalsub.length > 1)
 	var shareButton8 = document.querySelector('.vShare-R8')
 	//var shareButton9 = document.querySelector('.vShare-R9')
 	var shareButton10 = document.querySelector('.vShare-R10')
+	var shareButton11 = document.querySelector('.vShare-R11')
 
 	var shareButton12 = document.querySelector('.vShare-R12')
 	var shareButton13 = document.querySelector('.vShare-R13')
@@ -685,6 +686,7 @@ if(kakaotalsub.length > 1)
 	var shareiconButton8 = document.querySelector('.share-icons-container-R8')
 	//var shareiconButton9 = document.querySelector('.share-icons-container-R9')
 	var shareiconButton10 = document.querySelector('.share-icons-container-R10')
+	var shareiconButton11 = document.querySelector('.share-icons-container-R11')
 
 	var shareiconButton12 = document.querySelector('.share-icons-container-R12')
 	var shareiconButton13 = document.querySelector('.share-icons-container-R13')
@@ -770,6 +772,12 @@ if(kakaotalsub.length > 1)
       function share10() {
         navigator.share({
           text: 'https://media.enzactainternational.com/iboblast/docs/KR/Documents/10-Membership_Benefits_Guide.pdf',
+        })
+      }
+      shareButton11.addEventListener('click', share11)
+      function share11() {
+        navigator.share({
+          text: 'https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KREN1-261125.pdf',
         })
       }
 	  
@@ -1164,6 +1172,28 @@ if(kakaotalsub.length > 1)
 		            '</div>' +
 		            '</a>' +
 	          '</div>';  
+	          shareiconButton11.innerHTML =
+	          '<div class="sm-do-share-cointainer sm-do-share-cointainer-space3">' +
+	              '<p class="sm-do-share-cointainer-sharetitle"><b>Share it by:</b></p>' +
+		            '<a href="mailto:?subject=2027 Payment Calendar&body=https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KREN1-261125.pdf">' +
+		            '<div class="sm-do-share-icon-cont share-tooltip">' +
+		            '<img src="iboblast/USIBO/EN/img/email_2.svg" alt="">' +
+		            '<span class="share-tooltiptext">Share by Email</span>' +
+		            '</div>' +
+		            '</a>' +
+		            '<a href="sms:&body=2027 Payment Calendar: https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KREN1-261125.pdf">' +
+		            '<div class="sm-do-share-icon-cont share-tooltip">' +
+		            '<img src="iboblast/USIBO/EN/img/sms_2.svg" alt="">' +
+		            '<span class="share-tooltiptext">Share by SMS</span>' +
+		            '</div>' +
+		            '</a>' +
+		            '<a href="whatsapp://send?text=2027 Payment Calendar: https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KREN1-261125.pdf">' +
+		            '<div class="sm-do-share-icon-cont share-tooltip">' +
+		            '<img src="iboblast/USIBO/EN/img/whatsapp_2.svg" alt="">' +
+		            '<span class="share-tooltiptext">Share by Whatsapp</span>' +
+		            '</div>' +
+		            '</a>' +
+	          '</div>';
 			  
 			  shareiconButton12.innerHTML =
 	          '<div class="sm-do-share-cointainer sm-do-share-cointainer-space3">' +
@@ -1822,6 +1852,22 @@ if(kakaotalsub.length > 1)
 		            '</div>' +
 		            '</a>' +
 		            '<a href="whatsapp://send?text=Membership Benefits Guide: https://media.enzactainternational.com/iboblast/docs/KR/Documents/10-Membership_Benefits_Guide.pdf">' +
+		            '<div class="sm-do-share-icon-cont share-tooltip">' +
+		            '<img src="iboblast/USIBO/EN/img/whatsapp_2.svg" alt="">' +
+		            '<span class="share-tooltiptext">Share by Whatsapp</span>' +
+		            '</div>' +
+		            '</a>' +
+	          '</div>';
+	          shareiconButton11.innerHTML =
+	          '<div class="sm-do-share-cointainer sm-do-share-cointainer-space2">' +
+	              '<p class="sm-do-share-cointainer-sharetitle2"><b>Share it by:</b></p>' +
+		            '<a href="mailto:?subject=2027 Payment Calendar&body=https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KREN1-261125.pdf">' +
+		            '<div class="sm-do-share-icon-cont share-tooltip">' +
+		            '<img src="iboblast/USIBO/EN/img/email_2.svg" alt="">' +
+		            '<span class="share-tooltiptext">Share by Email</span>' +
+		            '</div>' +
+		            '</a>' +
+		            '<a href="whatsapp://send?text=2027 Payment Calendar: https://media.enzactainternational.com/iboblast/docs/KR/Documents/C-004-KREN1-261125.pdf">' +
 		            '<div class="sm-do-share-icon-cont share-tooltip">' +
 		            '<img src="iboblast/USIBO/EN/img/whatsapp_2.svg" alt="">' +
 		            '<span class="share-tooltiptext">Share by Whatsapp</span>' +
