@@ -359,14 +359,15 @@
       "description": "Todas las fechas importantes para tu negocio.",
       "downloadtext": "Descárgalo:",
       "sharetext": "Compártelo por:",
-      "languages": "EN,SP",
+      "languages": "EN,SP,KR",
       "en_doc_url": "https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USEN1-261112.pdf",
       "sp_doc_url": "https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USSP1-261112.pdf",
+      "kr_doc_url": "https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USKO1-261209.pdf",
 
-      "share_mailto_links": "mailto:?subject=Descarga el Calendario de Pagos 2027 de ENZACTA&body=Por favor descarga el documento de ENZACTA que necesites:%0D%0A%0D%0AArchivo en inglés: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USEN1-261112.pdf%0D%0AArchivo en español: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USSP1-261112.pdf",
-      "share_sms_links": "sms:&body=Descarga el Calendario de Pagos 2027 de ENZACTA. Archivo en inglés:&#13; https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USEN1-261112.pdf &#13; Archivo en español: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USSP1-261112.pdf",
-      "share_whatsapp_links": "whatsapp://send?text=Descarga el Calendario de Pagos 2027 de ENZACTA Archivo en inglés: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USEN1-261112.pdf Archivo en español: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USSP1-261112.pdf",
-      "share_mobile_links": "Descarga el Calendario de Pagos 2027 de ENZACTA. Archivo en inglés: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USEN1-261112.pdf Archivo en español: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USSP1-261112.pdf",
+      "share_mailto_links": "mailto:?subject=Descarga el Calendario de Pagos 2027 de ENZACTA&body=Por favor descarga el documento de ENZACTA que necesites:%0D%0A%0D%0AArchivo en inglés: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USEN1-261112.pdf%0D%0AArchivo en español: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USSP1-261112.pdf%0D%0AArchivo en coreano: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USKO1-261209.pdf",
+      "share_sms_links": "sms:&body=Descarga el Calendario de Pagos 2027 de ENZACTA. Archivo en inglés:&#13; https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USEN1-261112.pdf &#13; Archivo en español: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USSP1-261112.pdf &#13; Archivo en coreano: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USKO1-261209.pdf",
+      "share_whatsapp_links": "whatsapp://send?text=Descarga el Calendario de Pagos 2027 de ENZACTA Archivo en inglés: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USEN1-261112.pdf Archivo en español: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USSP1-261112.pdf Archivo en coreano: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USKO1-261209.pdf",
+      "share_mobile_links": "Descarga el Calendario de Pagos 2027 de ENZACTA. Archivo en inglés: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USEN1-261112.pdf Archivo en español: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USSP1-261112.pdf Archivo en coreano: https://enzactamedia.enzacta.com/prod/Customer/iboblast/docs/US/Documents/C-004-USKO1-261209.pdf",
       "community": "US"
       },
       {
