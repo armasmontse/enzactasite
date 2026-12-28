@@ -117,6 +117,34 @@ hr {
     <div class="col_1 alleft bo-ibo-title Notice-4rd-COL">게시일:</div>
     <div class="clear"></div>
 
+    <!--  Business Days in January -->
+    <div class="col_3 mleft Notice-1st-COL">
+        <span class="green bold p12">&nbsp; &nbsp; &nbsp;179</span>
+    </div>
+    <div class="col_3 alleft p10 Notice-2nd-COL">1월 영업 안내</div>
+    <div class="col_1 alcenter Notice-3rd-COL">
+        <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/KR/Notice/JanBusinessDays_KO_261223.png">
+            <img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" />
+        </a>
+    </div>
+    <div class= "col_3 alleft p10 Notice-4rd-COL">12/23/2026</div>
+    <div class="clear"></div>
+    <hr />
+
+    <!--  UNDEW Sun the cover SUN GEL Sales Discontinuation Notice -->
+    <div class="col_3 mleft Notice-1st-COL">
+        <span class="green bold p12">&nbsp; &nbsp; &nbsp;178</span>
+    </div>
+    <div class="col_3 alleft p10 Notice-2nd-COL">언듀 썬더커버 선 젤 판매 종료 안내</div>
+    <div class="col_1 alcenter Notice-3rd-COL">
+        <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/KR/Notice/UndewSunGelDiscontinuation_KO_261223.png">
+            <img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" />
+        </a>
+    </div>
+    <div class= "col_3 alleft p10 Notice-4rd-COL">12/23/2026</div>
+    <div class="clear"></div>
+    <hr />
+
     <!--  Discontinuation of Autoship Gift -->
     <div class="col_3 mleft Notice-1st-COL">
         <span class="green bold p12">&nbsp; &nbsp; &nbsp;177</span>
