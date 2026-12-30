@@ -151,7 +151,7 @@ hr
   <!-- FastPlan -->
   <div class="col_3 mleft mbottom30"><span class="green bold p12"> FastPlan</span></div>
     <div class="col_3 alleft p10"> Ten a la mano la información vital de tu negocio. </div>
-    <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/FastPlanMXSP1-260127-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a></div>
+    <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/FastPlanMXSP1-261228-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a></div>
     <div class="clear"></div>
     <hr />
 
@@ -167,7 +167,7 @@ hr
     <!-- Formato de Registro -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"> Formato de Registro</span></div>
     <div class="col_3 alleft p10">Este formato te permitirá incluir nueva gente dentro de tu red de negocio.</div>
-    <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-006-MX1-251217-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a></div>
+    <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-006-MX1-261222-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a></div>
     <div class="col_2 mright alleft p10"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-006-MX1-130905-training-s.pdf">Cómo llenarlo</a></div>
 
     <div class="clear"></div>
@@ -176,7 +176,7 @@ hr
     <!-- Formato Lista de Precios -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Lista de Precios</span></div>
     <div class="col_3 alleft p10">Consulta los precios de los productos.</div>
-    <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/ListaPrecios_261124.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
+    <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/ListaPrecios_261228.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
 
     <div class="clear"></div>
     <hr />
@@ -184,7 +184,7 @@ hr
     <!-- Formato Lista de Precios Sugeridos -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Lista de Precios Sugeridos</span> </div>
     <div class="col_3 alleft p10">Consulta los precios sugeridos de los productos.</div>
-    <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/ListaPreciosSugeridos_261126.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
+    <div class="col_1 alcenter"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/ListaPreciosSugeridos_261223.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down"/></a></div>
 
     <div class="clear"></div>
     <hr />
@@ -192,7 +192,7 @@ hr
     <!-- Formato Orden de Compra -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"> Orden de Compra </span></div>
     <div class="col_3 alleft p10"> Genera una compra de cualquier producto. </div>
-    <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-001-MX1-251218-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a></div>
+    <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-001-MX1-261228-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a></div>
     <div class="col_2 mright alleft p10"><a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/C-001-MX1-140908-training-s.pdf">Cómo llenarlo</a></div>
 
     <div class="clear"></div>
@@ -239,7 +239,7 @@ hr
     <!-- Folletos nuevos START -->
     <div class="col_3 mleft mbottom20"><span class="green bold p12"><img width="23" height="23" alt="Down" src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/images/newdoc-icon.svg"> Folleto de Autoship</span></div>
     <div class="col_3 alleft p10"> ¡Inscríbete en Autoship con tu tarjeta de crédito! </div>
-    <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/FlyerAutoship-MX-260128-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a> </div>
+    <div class="col_1 alcenter"> <a target='_blank' href="https://media.enzactainternational.com/iboblast/docs/MX/Documents/FlyerAutoship-MX-261228-s.pdf"><img src="https://enzactamedia.enzacta.com/prod/Customer/iboblast/MXIBO/SP/images/downloadarrow-icon.svg" width="20" height="20" alt="Down" /></a> </div>
     
     <div class="clear"></div>
     <hr /> 
